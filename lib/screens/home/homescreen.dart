@@ -107,11 +107,10 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
-
-      // BOTTOM NAV
-      bottomNavigationBar: _bottomNavBar(context),
     );
   }
+
+     
 
   // -------------------------
   // CATEGORY CHIP

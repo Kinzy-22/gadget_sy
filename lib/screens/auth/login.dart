@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:gadget_sy/config/constants/textstyles.dart';
+import 'package:gadget_sy/layout/main_layout.dart';
 import 'package:gadget_sy/screens/auth/signup.dart';
 import 'package:gadget_sy/screens/home/homescreen.dart';
 
@@ -104,7 +105,7 @@ class LoginScreen extends StatelessWidget {
                   onPressed: () {
                     Navigator.pushReplacement(
                       context,
-                      MaterialPageRoute(builder: (_) => const HomeScreen()),
+                      MaterialPageRoute(builder: (_) => const MainLayout()),
                     );
                   },
                   style: ElevatedButton.styleFrom(

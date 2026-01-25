@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:gadget_sy/config/constants/textstyles.dart';
+import 'package:gadget_sy/layout/main_layout.dart';
 import 'package:gadget_sy/screens/auth/login.dart';
 import 'package:gadget_sy/screens/home/homescreen.dart';
 
@@ -97,7 +98,7 @@ class Signup extends StatelessWidget {
                   onPressed: () {
                     Navigator.pushReplacement(
                       context,
-                      MaterialPageRoute(builder: (_) => const HomeScreen()),
+                      MaterialPageRoute(builder: (_) => const MainLayout()),
                     );
                   },
 
